@@ -75,3 +75,9 @@ Get environment varaible --> `getEnvValue()`
 ![image](https://github.com/user-attachments/assets/f6ec7074-6995-4686-bc9d-55d3424a0c6f)
 - file `lib/hooks/useNavItems.tsx`
 
+## Deploy
+```
+pnpm deploy:mainnet
+pnpm deploy:testnet
+```
+
